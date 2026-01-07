@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deckforge-lib"
+version = "0.1.0"
+description = "Core utilities and services for DeckForge"
+requires-python = ">=3.9"
+dependencies = [
+    "pika>=1.3.2",
+    "sqlalchemy>=2.0.0",
+    "pydantic-settings>=2.0.0",
+    "psycopg2-binary>=2.9.0",
+    "pymysql>=1.1.0",
+    "pymongo>=4.6.0",
+    "redis>=5.0.0"
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["deckforge_lib*"]
